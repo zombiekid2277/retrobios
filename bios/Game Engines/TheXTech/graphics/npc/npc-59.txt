@@ -1,6 +1,0 @@
-frames=2
-framestyle=1
-height=32
-width=32
-gfxwidth=48
-gfxheight=48
